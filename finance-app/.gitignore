@@ -59,6 +59,8 @@ instance/
 uploads/
 generated_pdfs/
 exports/
+*.tar.gz
+*.zip
 
 # Tests
 .pytest_cache/
